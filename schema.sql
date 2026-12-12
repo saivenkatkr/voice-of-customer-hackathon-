@@ -38,16 +38,3 @@ CREATE TABLE IF NOT EXISTS summary_cache (
     model TEXT NOT NULL,
     generated_at TEXT NOT NULL
 );
-
-CREATE TABLE IF NOT EXISTS discovered_themes (
-    theme_id TEXT PRIMARY KEY,
-    theme_name TEXT NOT NULL,
-    description TEXT NOT NULL,
-    created_at TEXT NOT NULL
-);
-
-CREATE TABLE IF NOT EXISTS comment_theme_assignments (
-    comment_key TEXT PRIMARY KEY,
-    theme_id TEXT NOT NULL,
-    FOREIGN KEY (theme_id) REFERENCES discovered_themes(theme_id)
-);

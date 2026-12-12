@@ -1,34 +1,4 @@
-
-# Environment variables and secrets
 .env
-.env.*
-!.env.example
-
-# Python virtual environments
-venv/
 .venv/
-
-# Python cache
-__pycache__/
-*.py[cod]
-*$py.class
-
-# Local databases and runtime files
 instance/
-*.db
-*.sqlite
-*.sqlite3
-
-# Generated datasets and analysis output
-data/processed/
-
-# Editor settings
-.vscode/
-
-# Temporary validation files
-validate_data.py
-
-# Operating system files
-.DS_Store
-Thumbs.db
-data/raw/processed/
+__pycache__/

@@ -1,6 +1,3 @@
-Flask
+flask
 python-dotenv
 requests
-pandas
-sentence-transformers
-scikit-learn
