@@ -1,0 +1,201 @@
+feedback_id,date,city,channel,rating,comment
+FB017,2026-09-01,Hyderabad,Email,4,"Super fast delivery, food was hot. Loved it!"
+FB061,2026-09-01,Pune,Play Store,4,"Super fast delivery, food was hot. Loved it!"
+FB090,2026-09-01,Delhi,App Store,1,Money debited twice for one order.
+FB107,2026-09-01,Mumbai,App Store,2,Quantity was much less than shown in the picture.
+FB113,2026-09-02,Hyderabad,App Store,2,App crashes when I apply a coupon.
+FB112,2026-09-03,Pune,App Store,5,"Refund was processed within minutes, impressed."
+FB116,2026-09-03,Delhi,Call Centre,3,"bhai 1 ghanta lag gaya delivery mein, khana thanda tha"
+FB139,2026-09-03,Pune,In-app,1,Quantity was much less than shown in the picture.
+FB197,2026-09-03,Bengaluru,App Store,5,"Super fast delivery, food was hot. Loved it!"
+FB006,2026-09-04,Mumbai,In-app,1,Latest update made the app very slow.
+FB046,2026-09-04,Bengaluru,Call Centre,4,"Support resolved my issue quickly, thanks."
+FB068,2026-09-04,Hyderabad,Email,3,Order came 50 minutes late and food was cold.
+FB078,2026-09-04,Hyderabad,Email,5,Coupon said 50% off but discount was only 20 rupees.
+FB080,2026-09-04,Bengaluru,In-app,1,"Support chat is a bot loop, never reach a human."
+FB185,2026-09-04,Bengaluru,In-app,3,Fast delivery but the fries were soggy.
+FB022,2026-09-05,Pune,Email,5,"Delivery took over an hour, tracking kept saying 5 mins."
+FB024,2026-09-05,Hyderabad,Call Centre,4,"Super fast delivery, food was hot. Loved it!"
+FB084,2026-09-05,Bengaluru,Play Store,1,Order came 50 minutes late and food was cold.
+FB184,2026-09-05,Delhi,Email,5,Great packaging and on-time delivery.
+FB003,2026-09-06,Hyderabad,In-app,2,Dessert was missing from my order.
+FB150,2026-09-06,Hyderabad,Email,3,Food was great but delivery was 30 minutes late.
+FB170,2026-09-06,Delhi,Email,3,Biryani was stale and smelled off.
+FB045,2026-09-07,Pune,App Store,4,App is smooth and the new tracking is accurate.
+FB163,2026-09-08,Delhi,Play Store,3,"Raised a ticket 5 days ago, no response."
+FB191,2026-09-08,Bengaluru,Email,2,"payment fail hua par paisa kat gaya, refund nahi aaya"
+FB010,2026-09-09,Bengaluru,App Store,2,Delivery fee and platform fee are too high now.
+FB048,2026-09-09,Delhi,Call Centre,1,Delivery fee and platform fee are too high now.
+FB019,2026-09-10,Delhi,Call Centre,1,"payment fail hua par paisa kat gaya, refund nahi aaya"
+FB056,2026-09-11,Hyderabad,Email,5,Rider was very polite and called before arriving.
+FB072,2026-09-11,Hyderabad,Email,5,khana mast tha aur time pe aaya
+FB156,2026-09-11,Hyderabad,Email,4,App is smooth and the new tracking is accurate.
+FB160,2026-09-11,Delhi,Call Centre,1,Coupon said 50% off but discount was only 20 rupees.
+FB001,2026-09-12,Bengaluru,App Store,5,Rider was very polite and called before arriving.
+FB031,2026-09-12,Pune,Call Centre,5,khana mast tha aur time pe aaya
+FB151,2026-09-13,Bengaluru,Play Store,2,Order came 50 minutes late and food was cold.
+FB183,2026-09-13,Hyderabad,Call Centre,3,Fast delivery but the fries were soggy.
+FB073,2026-09-16,Delhi,Play Store,1,"Delivery took over an hour, tracking kept saying 5 mins."
+FB187,2026-09-16,Bengaluru,Play Store,3,"Good food, but the fees are getting expensive."
+FB030,2026-09-17,Bengaluru,In-app,1,"Raised a ticket 5 days ago, no response."
+FB044,2026-09-17,Bengaluru,Play Store,5,"Super fast delivery, food was hot. Loved it!"
+FB124,2026-09-17,Hyderabad,Play Store,4,"Good food, but the fees are getting expensive."
+FB081,2026-09-19,Bengaluru,In-app,5,Great packaging and on-time delivery.
+FB171,2026-09-19,Delhi,Call Centre,5,"Support resolved my issue quickly, thanks."
+FB025,2026-09-20,Pune,In-app,3,"Got paneer instead of chicken, wrong order."
+FB101,2026-09-20,Mumbai,Email,5,"Support resolved my issue quickly, thanks."
+FB128,2026-09-20,Delhi,App Store,5,khana mast tha aur time pe aaya
+FB076,2026-09-21,Delhi,Email,1,
+FB032,2026-09-22,Mumbai,Play Store,4,"Good food, but the fees are getting expensive."
+FB070,2026-09-23,Pune,Play Store,3,
+FB051,2026-09-24,Hyderabad,Email,1,Biryani was stale and smelled off.
+FB131,2026-09-24,Hyderabad,Play Store,4,"Support resolved my issue quickly, thanks."
+FB004,2026-09-25,Bengaluru,Call Centre,2,Delivery fee and platform fee are too high now.
+FB047,2026-09-25,Mumbai,App Store,4,"Support resolved my issue quickly, thanks."
+FB100,2026-09-25,Delhi,Play Store,3,"Support chat is a bot loop, never reach a human."
+FB122,2026-09-25,Hyderabad,Call Centre,4,Food was great but delivery was 30 minutes late.
+FB195,2026-09-25,Bengaluru,Email,3,Food was great but delivery was 30 minutes late.
+FB173,2026-09-26,Mumbai,Play Store,5,"Support resolved my issue quickly, thanks."
+FB145,2026-09-27,Hyderabad,In-app,2,Support agent closed my complaint without solving it.
+FB075,2026-09-28,Bengaluru,Call Centre,4,Fast delivery but the fries were soggy.
+FB121,2026-09-28,Mumbai,Email,3,Fast delivery but the fries were soggy.
+FB141,2026-09-28,Hyderabad,Email,4,Great packaging and on-time delivery.
+FB158,2026-09-28,Bengaluru,Email,4,"Super fast delivery, food was hot. Loved it!"
+FB189,2026-09-29,Mumbai,In-app,4,Rider was very polite and called before arriving.
+FB099,2026-09-30,Mumbai,Play Store,3,"Got paneer instead of chicken, wrong order."
+FB077,2026-10-01,Hyderabad,Call Centre,4,Fast delivery but the fries were soggy.
+FB136,2026-10-02,Hyderabad,Email,2,Support agent closed my complaint without solving it.
+FB200,2026-10-02,Mumbai,In-app,2,"bhai 1 ghanta lag gaya delivery mein, khana thanda tha"
+FB114,2026-10-03,Pune,Email,3,Food was great but delivery was 30 minutes late.
+FB130,2026-10-03,Pune,In-app,2,Order came 50 minutes late and food was cold.
+FB161,2026-10-03,Bengaluru,In-app,5,"Refund was processed within minutes, impressed."
+FB005,2026-10-04,Delhi,Play Store,1,Quantity was much less than shown in the picture.
+FB014,2026-10-04,Mumbai,App Store,2,Money debited twice for one order.
+FB020,2026-10-04,Bengaluru,In-app,4,Fast delivery but the fries were soggy.
+FB055,2026-10-04,Hyderabad,Play Store,2,Money debited twice for one order.
+FB026,2026-10-05,Hyderabad,Play Store,5,"Refund was processed within minutes, impressed."
+FB065,2026-10-05,Hyderabad,Play Store,5,"Support resolved my issue quickly, thanks."
+FB018,2026-10-08,Mumbai,In-app,4,Rider was very polite and called before arriving.
+FB059,2026-10-08,Pune,App Store,4,Great packaging and on-time delivery.
+FB008,2026-10-09,Mumbai,Call Centre,3,Food was great but delivery was 30 minutes late.
+FB095,2026-10-09,Delhi,App Store,1,Login OTP never arrives.
+FB120,2026-10-09,Hyderabad,Call Centre,4,"Super fast delivery, food was hot. Loved it!"
+FB027,2026-10-10,Pune,Play Store,4,"Refund was processed within minutes, impressed."
+FB162,2026-10-10,Delhi,Call Centre,2,Order came 50 minutes late and food was cold.
+FB034,2026-10-11,Bengaluru,Call Centre,2,Delivery fee and platform fee are too high now.
+FB085,2026-10-11,Delhi,App Store,2,"Delivery took over an hour, tracking kept saying 5 mins."
+FB002,2026-10-12,Delhi,App Store,1,Money debited twice for one order.
+FB052,2026-10-12,Hyderabad,Email,5,Rider was very polite and called before arriving.
+FB137,2026-10-12,Hyderabad,Call Centre,1,"Support chat is a bot loop, never reach a human."
+FB193,2026-10-12,Delhi,Play Store,5,"Super fast delivery, food was hot. Loved it!"
+FB167,2026-10-13,Pune,In-app,3,Latest update made the app very slow.
+FB021,2026-10-15,Mumbai,In-app,5,khana mast tha aur time pe aaya
+FB102,2026-10-15,Mumbai,Email,5,App is smooth and the new tracking is accurate.
+FB115,2026-10-15,Bengaluru,Call Centre,3,Delivery fee and platform fee are too high now.
+FB118,2026-10-16,Bengaluru,Play Store,3,Support agent closed my complaint without solving it.
+FB123,2026-10-16,Hyderabad,App Store,4,"Support resolved my issue quickly, thanks."
+FB144,2026-10-16,Hyderabad,App Store,2,"ETA showed 25 mins, got it after 70."
+FB086,2026-10-18,Delhi,Call Centre,1,
+FB180,2026-10-18,Hyderabad,In-app,1,"Raised a ticket 5 days ago, no response."
+FB096,2026-10-19,Mumbai,App Store,3,"Good food, but the fees are getting expensive."
+FB033,2026-10-20,Hyderabad,Email,1,Refund for cancelled order still not received after 7 days.
+FB037,2026-10-20,Delhi,In-app,1,Dessert was missing from my order.
+FB105,2026-10-20,Hyderabad,In-app,1,"Raised a ticket 5 days ago, no response."
+FB028,2026-10-21,Hyderabad,Email,1,"ETA showed 25 mins, got it after 70."
+FB079,2026-10-21,Pune,Call Centre,4,Rider was very polite and called before arriving.
+FB176,2026-10-21,Pune,Call Centre,1,Biryani was stale and smelled off.
+FB188,2026-10-21,Mumbai,App Store,3,Order came 50 minutes late and food was cold.
+FB094,2026-10-22,Hyderabad,In-app,4,Rider was very polite and called before arriving.
+FB111,2026-10-22,Mumbai,Play Store,1,Login OTP never arrives.
+FB023,2026-10-23,Delhi,Email,5,"Support resolved my issue quickly, thanks."
+FB062,2026-10-23,Pune,Play Store,1,"payment fail hua par paisa kat gaya, refund nahi aaya"
+FB087,2026-10-23,Bengaluru,App Store,1,Coupon said 50% off but discount was only 20 rupees.
+FB119,2026-10-24,Hyderabad,Play Store,1,"Ordered 3 items, received only 2."
+FB011,2026-10-25,Bengaluru,In-app,4,Rider was very polite and called before arriving.
+FB029,2026-10-25,Bengaluru,In-app,3,Fast delivery but the fries were soggy.
+FB138,2026-10-25,Hyderabad,In-app,5,Pizza was soggy and toppings were missing.
+FB157,2026-10-25,Bengaluru,In-app,3,"Good food, but the fees are getting expensive."
+FB007,2026-10-26,Hyderabad,Email,2,"Raised a ticket 5 days ago, no response."
+FB104,2026-10-26,Delhi,Email,2,"Raised a ticket 5 days ago, no response."
+FB143,2026-10-26,Delhi,App Store,5,Great packaging and on-time delivery.
+FB043,2026-10-27,Pune,Call Centre,1,
+FB134,2026-10-27,Bengaluru,Call Centre,5,Latest update made the app very slow.
+FB194,2026-10-27,Mumbai,Email,1,Pizza was soggy and toppings were missing.
+FB064,2026-10-28,Bengaluru,In-app,1,"Support chat is a bot loop, never reach a human."
+FB098,2026-10-28,Pune,Play Store,4,App is smooth and the new tracking is accurate.
+FB159,2026-10-28,Mumbai,In-app,1,Quantity was much less than shown in the picture.
+FB169,2026-10-28,Delhi,In-app,1,Latest update made the app very slow.
+FB199,2026-10-28,Pune,Email,1,Order came 50 minutes late and food was cold.
+FB110,2026-10-29,Hyderabad,Play Store,4,khana mast tha aur time pe aaya
+FB175,2026-10-29,Pune,In-app,5,"Super fast delivery, food was hot. Loved it!"
+FB186,2026-10-29,Hyderabad,In-app,5,"Support resolved my issue quickly, thanks."
+FB174,2026-10-30,Mumbai,Play Store,5,khana mast tha aur time pe aaya
+FB036,2026-10-31,Mumbai,Call Centre,4,App is smooth and the new tracking is accurate.
+FB042,2026-10-31,Hyderabad,In-app,1,Money debited twice for one order.
+FB142,2026-10-31,Pune,Call Centre,2,"Raised a ticket 5 days ago, no response."
+FB164,2026-10-31,Mumbai,Email,3,"Good food, but the fees are getting expensive."
+FB126,2026-11-01,Bengaluru,Play Store,3,"Good food, but the fees are getting expensive."
+FB177,2026-11-01,Pune,Call Centre,3,"Good food, but the fees are getting expensive."
+FB198,2026-11-01,Bengaluru,Play Store,3,Fast delivery but the fries were soggy.
+FB041,2026-11-02,Hyderabad,Email,3,Order came 50 minutes late and food was cold.
+FB060,2026-11-02,Mumbai,Call Centre,1,Biryani was stale and smelled off.
+FB127,2026-11-02,Hyderabad,Call Centre,2,Login OTP never arrives.
+FB012,2026-11-03,Hyderabad,Email,2,Order came 50 minutes late and food was cold.
+FB135,2026-11-03,Pune,In-app,2,"Ordered 3 items, received only 2."
+FB106,2026-11-04,Delhi,App Store,1,Prices on the app are higher than in the restaurant.
+FB140,2026-11-05,Hyderabad,App Store,4,Rider was very polite and called before arriving.
+FB054,2026-11-06,Pune,In-app,4,Fast delivery but the fries were soggy.
+FB057,2026-11-06,Delhi,Play Store,2,Delivery fee and platform fee are too high now.
+FB067,2026-11-06,Hyderabad,Email,5,"Refund was processed within minutes, impressed."
+FB179,2026-11-06,Mumbai,Email,5,Rider was very polite and called before arriving.
+FB181,2026-11-06,Pune,In-app,2,Money debited twice for one order.
+FB016,2026-11-07,Mumbai,In-app,3,Biryani was stale and smelled off.
+FB053,2026-11-07,Bengaluru,Play Store,4,Rider was very polite and called before arriving.
+FB129,2026-11-07,Delhi,Call Centre,1,Prices on the app are higher than in the restaurant.
+FB013,2026-11-08,Bengaluru,Play Store,1,Dessert was missing from my order.
+FB071,2026-11-08,Bengaluru,App Store,2,Latest update made the app very slow.
+FB083,2026-11-08,Bengaluru,App Store,1,Money debited twice for one order.
+FB088,2026-11-08,Pune,Email,5,"bhai 1 ghanta lag gaya delivery mein, khana thanda tha"
+FB132,2026-11-08,Mumbai,Call Centre,5,Great packaging and on-time delivery.
+FB172,2026-11-08,Bengaluru,Call Centre,5,"Refund was processed within minutes, impressed."
+FB074,2026-11-10,Hyderabad,Call Centre,5,Rider was very polite and called before arriving.
+FB190,2026-11-10,Bengaluru,In-app,3,Fast delivery but the fries were soggy.
+FB038,2026-11-11,Bengaluru,Play Store,1,"Support chat is a bot loop, never reach a human."
+FB066,2026-11-11,Delhi,Call Centre,4,Food was great but delivery was 30 minutes late.
+FB152,2026-11-11,Delhi,Play Store,3,Food was great but delivery was 30 minutes late.
+FB153,2026-11-12,Pune,In-app,2,Order came 50 minutes late and food was cold.
+FB166,2026-11-12,Delhi,Play Store,2,Prices on the app are higher than in the restaurant.
+FB182,2026-11-12,Mumbai,Play Store,3,"bhai 1 ghanta lag gaya delivery mein, khana thanda tha"
+FB089,2026-11-13,Delhi,Email,4,"Support resolved my issue quickly, thanks."
+FB147,2026-11-13,Bengaluru,App Store,3,
+FB154,2026-11-13,Hyderabad,App Store,2,Refund for cancelled order still not received after 7 days.
+FB015,2026-11-14,Mumbai,Play Store,2,Biryani was stale and smelled off.
+FB168,2026-11-14,Hyderabad,Email,5,App is smooth and the new tracking is accurate.
+FB050,2026-11-15,Delhi,Call Centre,1,Money debited twice for one order.
+FB091,2026-11-15,Delhi,Call Centre,2,App crashes when I apply a coupon.
+FB146,2026-11-15,Bengaluru,In-app,1,Pizza was soggy and toppings were missing.
+FB192,2026-11-15,Pune,App Store,2,"Delivery took over an hour, tracking kept saying 5 mins."
+FB009,2026-11-16,Bengaluru,Call Centre,2,"Raised a ticket 5 days ago, no response."
+FB148,2026-11-17,Bengaluru,Call Centre,2,"Delivery took over an hour, tracking kept saying 5 mins."
+FB049,2026-11-18,Delhi,App Store,5,Great packaging and on-time delivery.
+FB069,2026-11-18,Pune,Email,1,Order came 50 minutes late and food was cold.
+FB149,2026-11-18,Mumbai,Call Centre,3,"Good food, but the fees are getting expensive."
+FB035,2026-11-19,Mumbai,Email,3,Fast delivery but the fries were soggy.
+FB063,2026-11-19,Hyderabad,Email,5,Great packaging and on-time delivery.
+FB196,2026-11-19,Delhi,Email,3,Food was great but delivery was 30 minutes late.
+FB097,2026-11-22,Bengaluru,Play Store,3,"payment fail hua par paisa kat gaya, refund nahi aaya"
+FB108,2026-11-22,Hyderabad,Email,5,App is smooth and the new tracking is accurate.
+FB165,2026-11-22,Mumbai,App Store,3,Food was great but delivery was 30 minutes late.
+FB039,2026-11-23,Hyderabad,Play Store,2,"payment fail hua par paisa kat gaya, refund nahi aaya"
+FB040,2026-11-24,Delhi,App Store,5,"Refund was processed within minutes, impressed."
+FB058,2026-11-24,Delhi,In-app,5,"Support resolved my issue quickly, thanks."
+FB103,2026-11-24,Bengaluru,Email,1,Order came 50 minutes late and food was cold.
+FB155,2026-11-24,Mumbai,App Store,3,Latest update made the app very slow.
+FB133,2026-11-25,Pune,Play Store,3,"Good food, but the fees are getting expensive."
+FB117,2026-11-27,Mumbai,App Store,1,Prices on the app are higher than in the restaurant.
+FB082,2026-11-29,Bengaluru,In-app,1,Latest update made the app very slow.
+FB092,2026-11-29,Mumbai,App Store,1,"Raised a ticket 5 days ago, no response."
+FB093,2026-11-29,Pune,In-app,2,"Support chat is a bot loop, never reach a human."
+FB109,2026-11-29,Pune,Email,5,khana mast tha aur time pe aaya
+FB178,2026-11-29,Delhi,Play Store,1,Order came 50 minutes late and food was cold.
+FB125,2026-11-30,Hyderabad,Play Store,5,Great packaging and on-time delivery.

@@ -19,7 +19,7 @@ import json
 import re
 from datetime import datetime, timezone
 
-from config import ANALYSIS_VERSION, SUMMARY_PROMPT_VERSION, THEMES
+from config import ANALYSIS_VERSION, SUMMARY_PROMPT_VERSION
 from db import get_db
 from services import stats
 from services.filters import FROM_ANALYSED
@@ -64,7 +64,7 @@ def build_facts():
         issues.append({
             "rank": rank,
             "theme": theme["theme"],
-            "label": THEMES.get(theme["theme"], theme["theme"]),
+            "label": theme["theme_name"],
             "count": theme["problems"],               # negative + mixed
             "negative": theme["negative"],
             "mixed": theme["mixed"],
@@ -89,26 +89,30 @@ def build_facts():
     }
 
 
+
 def _top_problem_themes():
-    """Themes ranked by number of negative + mixed comments ('other' excluded)."""
+    """Rank discovered themes by negative + mixed comments."""
     rows = get_db().execute(
         f"""
-        SELECT a.theme AS theme,
-               COUNT(*) AS total,
-               SUM(a.sentiment = 'negative') AS negative,
-               SUM(a.sentiment = 'mixed') AS mixed,
-               SUM(a.sentiment IN ('negative', 'mixed')) AS problems
+        SELECT
+            a.theme AS theme,
+            d.theme_name AS theme_name,
+            COUNT(*) AS total,
+            SUM(a.sentiment = 'negative') AS negative,
+            SUM(a.sentiment = 'mixed') AS mixed,
+            SUM(a.sentiment IN ('negative', 'mixed')) AS problems
         FROM {FROM_ANALYSED}
-        WHERE a.theme != 'other'
-        GROUP BY a.theme
+        JOIN discovered_themes d
+            ON d.theme_id = a.theme
+        GROUP BY a.theme, d.theme_name
         HAVING problems > 0
-        ORDER BY problems DESC, negative DESC, a.theme
+        ORDER BY problems DESC, negative DESC, d.theme_name
         LIMIT ?
         """,
         (ANALYSIS_VERSION, TOP_N),
     ).fetchall()
-    return [dict(row) for row in rows]
 
+    return [dict(row) for row in rows]
 
 def _top_cities(theme):
     rows = get_db().execute(

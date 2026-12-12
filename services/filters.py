@@ -1,3 +1,4 @@
+
 """Shared filter and SQL helpers."""
 
 from datetime import datetime
@@ -33,6 +34,7 @@ def _is_valid_month(value: str) -> bool:
     """Return True if value is a valid YYYY-MM month string."""
     if len(value) != 7:
         return False
+
     try:
         datetime.strptime(value, "%Y-%m")
         return True
@@ -41,20 +43,22 @@ def _is_valid_month(value: str) -> bool:
 
 
 def parse_filters(args: Mapping[str, Any] | None) -> dict[str, str]:
-    """Extract and normalise supported filter parameters from request args."""
+    """Extract and normalise supported filter parameters."""
     source = args or {}
     parsed: dict[str, str] = {}
+
     for key in FILTER_KEYS:
         raw = source.get(key, "")
         parsed[key] = str(raw).strip() if raw is not None else ""
 
     mismatch_val = parsed["mismatch"].lower()
     parsed["mismatch"] = "1" if mismatch_val in ("1", "true", "on") else ""
+
     return parsed
 
 
 def build_where(f: Mapping[str, Any] | None) -> tuple[str, list[Any]]:
-    """Build a parameterised SQL WHERE clause and params list from parsed filters."""
+    """Build a parameterised SQL WHERE clause and params list."""
     filters = f or {}
     clauses: list[str] = []
     params: list[Any] = []
@@ -75,6 +79,7 @@ def build_where(f: Mapping[str, Any] | None) -> tuple[str, list[Any]]:
             rating = int(rating_raw)
         except ValueError:
             rating = 0
+
         if 1 <= rating <= 5:
             clauses.append("f.rating = ?")
             params.append(rating)
@@ -84,8 +89,10 @@ def build_where(f: Mapping[str, Any] | None) -> tuple[str, list[Any]]:
         clauses.append("a.sentiment = ?")
         params.append(sentiment)
 
+    # Theme IDs are dynamically discovered and stored in analysis_cache.
+    # Do not validate against a hard-coded theme dictionary.
     theme = str(filters.get("theme") or "").strip()
-    if theme and theme in config.THEMES:
+    if theme:
         clauses.append("a.theme = ?")
         params.append(theme)
 
@@ -101,10 +108,13 @@ def build_where(f: Mapping[str, Any] | None) -> tuple[str, list[Any]]:
     q = str(filters.get("q") or "").strip()
     if q:
         pattern = f"%{_escape_like(q)}%"
-        clauses.append("(f.feedback_id LIKE ? ESCAPE '\\' OR f.comment LIKE ? ESCAPE '\\')")
+        clauses.append(
+            "(f.feedback_id LIKE ? ESCAPE '\\' "
+            "OR f.comment LIKE ? ESCAPE '\\')"
+        )
         params.extend([pattern, pattern])
 
     if not clauses:
         return "", []
-    return "WHERE " + " AND ".join(clauses), params
 
+    return "WHERE " + " AND ".join(clauses), params
